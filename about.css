@@ -1,0 +1,179 @@
+body {
+  margin: 0px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+ul {
+  list-style-type: none;
+  padding: 0px;
+}
+
+/* Nav Section */
+
+.nav {
+  background-color: #d0ffef;
+  border-bottom: 5px solid #68676b;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+.nav-links ul {
+  display: flex;
+  gap: 50px;
+}
+
+.logo {
+  width: 100px;
+}
+.cart {
+  width: 50px;
+}
+.nav-link {
+  text-decoration: none;
+  color: #68676b;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: verdana;
+}
+.nav-link:hover {
+  color: #289985;
+  transition: all 0.5s;
+}
+.banner-img {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+hr {
+  width: 50%;
+  border: 1px solid rgba(104, 103, 107, 0.2);
+  margin-block: 20px;
+}
+
+/* About  */
+.about-section {
+  background-color: #f9f9f9;
+  padding-block: 50px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0px 0px 3px 2px rgb(225, 224, 224);
+  width: 50%;
+}
+.about-content {
+  text-align: center;
+}
+.about-title {
+  color: #2ab89e;
+  font-size: 40px;
+}
+.about-text {
+  width: 80%;
+  margin: auto;
+  color: #68676b;
+}
+
+/* team */
+.section-tilte {
+  color: #68676b;
+}
+.section-special-title {
+  color: #2ab89e;
+}
+
+.teams-section {
+  background-color: #f9f9f9;
+  padding-block: 50px;
+  margin: 150px 40px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 3px 2px rgb(225, 224, 224);
+}
+.team-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.team-title h2 {
+  text-align: center;
+}
+.team {
+  width: 300px;
+  text-align: center;
+  border-bottom: 5px solid #2ab89e;
+  background-color: white;
+  padding-top: 10px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 6px 2px rgb(232, 231, 231);
+  height: 300px;
+}
+.team-img {
+  width: 50%;
+  border: 5px solid #2ab89e;
+  border-radius: 50%;
+  height: 125px;
+  margin-top: 30px;
+}
+.team-major {
+  font-style: italic;
+  color: #2ab89e;
+}
+.team-name {
+  color: #68676b;
+}
+
+/* Footer Section */
+footer {
+  background-color: #d0ffef;
+  color: #68676b;
+  border-top: 5px solid #68676b;
+  margin-top: 50px;
+}
+.footer {
+  display: flex;
+  justify-content: space-around;
+}
+
+.quick-link {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  transition: 0.2s;
+}
+.quick-link:hover {
+  color: black !important;
+  border-bottom: 4px solid #2ab89e !important;
+}
+.social-icon i {
+  color: black;
+  font-size: 20px;
+  transition: 0.5s;
+}
+.social-icon :hover {
+  color: #2ab89e;
+}
+
+.social-icons ul {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.subscribe-btn {
+  background-color: #2ab89e;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+.subscribe-btn:hover {
+  opacity: 0.8;
+}
+.subscribe-input {
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+}
+.copyright {
+  text-align: center;
+  color: #b7b7b7;
+  padding-bottom: 30px;
+}

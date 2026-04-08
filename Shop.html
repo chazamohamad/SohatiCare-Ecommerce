@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>SohatiCare</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="shop.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+      integrity="sha512-dPXYcDub/aeb08c63jRq/k6GaKccl256JQy/AnOq7CAnEZ9FzSL9wSbcZkMp4R26vBsMLFYH4kQ67/bbV8XaCQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Nav Section -->
+    <div class="nav">
+      <div class="nav-logo">
+        <a href="#"><img src="images/logo-transparent.png" class="logo" /></a>
+      </div>
+
+      <div class="nav-links">
+        <ul>
+          <li><a href="Home.html" class="nav-link">Home</a></li>
+          <li><a href="Contact.html" class="nav-link">Contact</a></li>
+          <li><a href="About.html" class="nav-link">About Us</a></li>
+          <li><a href="Shop.html" class="nav-link">Shop</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-cart">
+        <span id="count-cart">0</span>
+        <a href="Cart.html"
+          ><img src="images/shopping-bag.png" class="cart"
+        /></a>
+      </div>
+    </div>
+
+    <!-- Products Section -->
+    <section class="products-shop">
+      <div class="category-section">
+        <h2>
+          <span class="section-tilte">Body </span>
+          <span class="section-special-title">Creams</span>
+        </h2>
+        <div class="category-container">
+          <div class="card">
+            <img
+              src="images/Products/mustela.png"
+              alt="product-img"
+              class="product-img"
+              id="product-image"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Mustela</h3>
+              <p class="product-details-desc">Hydra Bébé® Body lotion 300ML</p>
+              <p class="product-details-price"><b>Price:</b> $14.43</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="images/Products/ducray.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Duracy</h3>
+              <p class="product-details-desc">
+                Ictyane Hydrating Body Lotion 400ML
+              </p>
+              <p class="product-details-price"><b>Price:</b> $21.04</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+          <div class="card">
+            <span class="offer">Offer 20%</span>
+            <img
+              src="images/Products/Cetaphil.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Cetaphil</h3>
+              <p class="product-details-desc">Moisturizing Lotion</p>
+              <p class="product-details-price">
+                <b>Price:</b> $10.26
+                <span class="sales"><del>$14.65</del></span>
+              </p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="images/Products/Nutratopicpro.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">ISDIN</h3>
+              <p class="product-details-desc">
+                Nutratopic Pro-AMP Lotion 400ML
+              </p>
+              <p class="product-details-price">
+                <b>Price:</b> $26.72
+                <span class="sales"><del>$31.44</del></span>
+              </p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div class="category-section">
+        <h2>
+          <span class="section-tilte">Eyes</span>
+          <span class="section-special-title">Serum</span>
+        </h2>
+        <div class="category-container">
+          <div class="card">
+            <img
+              src="images/Products/Retinol.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Retinol</h3>
+              <p class="product-details-desc">Retinol Super Eye Lift 15ml</p>
+              <p class="product-details-price"><b>Price:</b> $57.00</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="images/Products/Aloelab.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Aloelab</h3>
+              <p class="product-details-desc">Aloe 10% Acid Serum 50ml</p>
+              <p class="product-details-price"><b>Price:</b> $9.70</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="images/Products/Shimmerbodyoil.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Azalia</h3>
+              <p class="product-details-desc">Shimmer body oil</p>
+              <p class="product-details-price"><b>Price:</b> $13.32</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="images/Products/Filorga.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Filorga</h3>
+              <p class="product-details-desc">NEW Global Repair Lips 15ml</p>
+              <p class="product-details-price"><b>Price:</b> $57.00</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div class="category-section">
+        <h2>
+          <span class="section-tilte">Hair</span>
+          <span class="section-special-title">Oils</span>
+        </h2>
+        <div class="category-container">
+          <div class="card">
+            <img
+              src="images/Products/rene.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Rene Furterer</h3>
+              <p class="product-details-desc">
+                Absolue Kératine, Sublime Renewal
+              </p>
+              <p class="product-details-price"><b>Price:</b> $31.60</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="images/Products/advancis.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Advancis</h3>
+              <p class="product-details-desc">Advancis Shine Hair Serum 75ml</p>
+              <p class="product-details-price"><b>Price:</b> $14.99</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="images/Products/madica.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Madica Swiss</h3>
+              <p class="product-details-desc">Coconut Pure Oil For Hair 50ml</p>
+              <p class="product-details-price"><b>Price:</b> $8.00</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="images/Products/khan.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Khan Al Saboun</h3>
+              <p class="product-details-desc">
+                Khan Al Saboun Hair Nourishment Oil
+              </p>
+              <p class="product-details-price"><b>Price:</b> $13.32</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="category-container" id="moreProduct">
+          <div class="card">
+            <img
+              src="images/Products/mustela.png"
+              alt="product-img"
+              class="product-img"
+              id="product-image"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Mustela</h3>
+              <p class="product-details-desc">Hydra Bébé® Body lotion 300ML</p>
+              <p class="product-details-price"><b>Price:</b> 14.43</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="images/Products/ducray.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Duracy</h3>
+              <p class="product-details-desc">
+                Ictyane Hydrating Body Lotion 400ML
+              </p>
+              <p class="product-details-price"><b>Price:</b> $21.04</p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="images/Products/Cetaphil.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">Cetaphil</h3>
+              <p class="product-details-desc">Moisturizing Lotion</p>
+              <p class="product-details-price">
+                <b>Price:</b> $10.26
+                <span class="sales"><del>$14.65</del></span>
+              </p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="images/Products/Nutratopicpro.png"
+              alt="product-img"
+              class="product-img"
+            />
+            <div class="product-details">
+              <h3 class="product-details-title">ISDIN</h3>
+              <p class="product-details-desc">
+                Nutratopic Pro-AMP Lotion 400ML
+              </p>
+              <p class="product-details-price">
+                <b>Price:</b> $26.72
+                <span class="sales"><del>$31.44</del></span>
+              </p>
+              <button class="add-cart" onclick="clicCart()">Add to cart</button>
+            </div>
+          </div>
+        </div>
+        <button id="see-more" class="more-btn" onclick="addMore()">
+          See More
+        </button>
+      </div>
+      <hr />
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+      <div class="footer">
+        <div class="quick-links">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="#" class="quick-link">Home</a></li>
+            <li><a href="#" class="quick-link">Contact</a></li>
+            <li><a href="#" class="quick-link">About</a></li>
+            <li><a href="#" class="quick-link">Shop</a></li>
+          </ul>
+        </div>
+
+        <div class="social-icons">
+          <h2>Follow Us</h2>
+          <ul>
+            <li>
+              <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+            </li>
+            <li>
+              <a href="#" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="subscribe">
+          <h2>Subscribe</h2>
+          <input
+            class="subscribe-input"
+            type="email"
+            name="mail"
+            placeholder="Enter your email"
+          />
+          <br />
+          <button class="subscribe-btn">Subscribe</button>
+        </div>
+      </div>
+      <p class="copyright">
+        <script>
+          document.write(new Date().getFullYear());
+        </script>
+        ©ChazaMhd.All rights reserved
+      </p>
+    </footer>
+    <script src="shop.js"></script>
+  </body>
+</html>

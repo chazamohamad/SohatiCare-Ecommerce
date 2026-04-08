@@ -1,0 +1,173 @@
+body {
+  margin: 0px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0px;
+}
+/* Nav Section */
+
+.nav {
+  background-color: #d0ffef;
+  border-bottom: 5px solid #68676b;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+.nav-links ul {
+  display: flex;
+  gap: 50px;
+}
+
+.logo {
+  width: 100px;
+}
+.cart {
+  width: 50px;
+}
+.nav-link {
+  text-decoration: none;
+  color: #68676b;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: verdana;
+}
+.nav-link:hover {
+  color: #289985;
+  transition: all 0.5s;
+}
+
+hr {
+  width: 90%;
+  border: 1px solid rgba(104, 103, 107, 0.2);
+  margin-block: 40px;
+}
+
+/* Cart Section */
+.cart-section {
+  width: 70%;
+  margin: auto;
+  margin-top: 50px;
+  box-shadow: 0px 0px 3px 2px rgb(225, 224, 224);
+  border-radius: 5px;
+}
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.item-img {
+  width: 100px;
+}
+.pricePdt {
+  color: #68676b;
+  font-size: 13px;
+}
+.namepdt {
+  font-size: 17px;
+  font-weight: bold;
+}
+.prices {
+  color: #2ab89e;
+  font-weight: bold;
+}
+.quantite {
+  border: 1px solid #bebec0;
+  border-radius: 3px;
+  padding: 1px 15px;
+}
+.minus,
+.plus {
+  color: #bebec0;
+  border: 1px solid #bebec0;
+  padding: 5px 15px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.item-content {
+  display: flex;
+  align-items: center;
+}
+.item-quantity {
+  display: flex;
+  align-items: center;
+  padding-right: 20px;
+  gap: 5px;
+}
+.pay {
+  text-align: center;
+  padding-bottom: 20px;
+}
+.totalOrder {
+  font-weight: bold;
+}
+.cartOrder {
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  background-color: #68676b;
+  cursor: pointer;
+}
+.cartOrder:hover {
+  opacity: 0.8;
+}
+/* Footer Section */
+footer {
+  background-color: #d0ffef;
+  color: #68676b;
+  border-top: 5px solid #68676b;
+  margin-top: 50px;
+}
+.footer {
+  display: flex;
+  justify-content: space-around;
+}
+
+.quick-link {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  transition: 0.2s;
+}
+.quick-link:hover {
+  color: black !important;
+  border-bottom: 4px solid #2ab89e !important;
+}
+.social-icon i {
+  color: black;
+  font-size: 20px;
+  transition: 0.5s;
+}
+.social-icon :hover {
+  color: #2ab89e;
+}
+
+.social-icons ul {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.subscribe-btn {
+  background-color: #2ab89e;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+.subscribe-btn:hover {
+  opacity: 0.8;
+}
+.subscribe-input {
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+}
+.copyright {
+  text-align: center;
+  color: #b7b7b7;
+  padding-bottom: 30px;
+}

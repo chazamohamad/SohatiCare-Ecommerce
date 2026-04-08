@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>SohatiCare</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="cart.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+      integrity="sha512-dPXYcDub/aeb08c63jRq/k6GaKccl256JQy/AnOq7CAnEZ9FzSL9wSbcZkMp4R26vBsMLFYH4kQ67/bbV8XaCQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Nav Section -->
+    <div class="nav">
+      <div class="nav-logo">
+        <a href="#"><img src="images/logo-transparent.png" class="logo" /></a>
+      </div>
+
+      <div class="nav-links">
+        <ul>
+          <li><a href="Home.html" class="nav-link">Home</a></li>
+          <li><a href="Contact.html" class="nav-link">Contact</a></li>
+          <li><a href="About.html" class="nav-link">About Us</a></li>
+          <li><a href="Shop.html" class="nav-link">Shop</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-cart">
+        <a href="#"><img src="images/shopping-bag.png" class="cart" /></a>
+      </div>
+    </div>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+      <div class="cartOfProduct">
+        <div class="cart-item">
+          <div class="item-content">
+            <div>
+              <img src="images/Products/Filorga.png" class="item-img" />
+            </div>
+
+            <div>
+              <p class="productContent">
+                <span class="namepdt">Filorga</span> <br />
+                <span class="pricePdt"
+                  >Price:$ <span id="priceOfProduct">57</span></span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="item-quantity">
+            <button class="minus" onclick="IncrementQuantity()">+</button>
+            <p class="quantite" id="productQuantities">1</p>
+            <button class="plus" onclick="DecrementQuantity()">-</button>
+            <p class="prices">$<span class="price" id="totalPrice"></span></p>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="cart-item">
+          <div class="item-content">
+            <div>
+              <img src="images/Products/rene.png" class="item-img" />
+            </div>
+            <div>
+              <p class="productContent">
+                <span class="namepdt">Rene Furterer</span> <br /><span
+                  class="pricePdt"
+                  >Price:$13</span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="item-quantity">
+            <button class="minus">+</button>
+            <p class="quantite">0</p>
+            <button class="plus">-</button>
+            <p class="prices">$<span class="price">13</span></p>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="cart-item">
+          <div class="item-content">
+            <div><img src="images/Products/khan.png" class="item-img" /></div>
+            <div>
+              <p class="productContent">
+                <span class="namepdt">Khan Saboun Oil</span> <br /><span
+                  class="pricePdt"
+                  >Price:$31</span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="item-quantity">
+            <button class="minus">+</button>
+            <p class="quantite">2</p>
+            <button class="plus">-</button>
+            <p class="prices">$<span class="price">31</span></p>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="pay">
+          <p class="totalOrder">
+            Total Price: <span class="orderPrice" id="orderPrice"></span>$
+          </p>
+          <a href="Order.html"> <button class="cartOrder">Order Now</button></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+      <div class="footer">
+        <div class="quick-links">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="#" class="quick-link">Home</a></li>
+            <li><a href="#" class="quick-link">Contact</a></li>
+            <li><a href="#" class="quick-link">About</a></li>
+            <li><a href="#" class="quick-link">Shop</a></li>
+          </ul>
+        </div>
+
+        <div class="social-icons">
+          <h2>Follow Us</h2>
+          <ul>
+            <li>
+              <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+            </li>
+            <li>
+              <a href="#" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="subscribe">
+          <h2>Subscribe</h2>
+          <input
+            class="subscribe-input"
+            type="email"
+            name="mail"
+            placeholder="Enter your email"
+          />
+          <br />
+          <button class="subscribe-btn">Subscribe</button>
+        </div>
+      </div>
+      <p class="copyright">
+        <script>
+          document.write(new Date().getFullYear());
+        </script>
+        ©ChazaMhd.All rights reserved
+      </p>
+    </footer>
+    <script src="cart.js"></script>
+  </body>
+</html>
